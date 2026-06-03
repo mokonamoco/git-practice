@@ -1,1 +1,2 @@
 Hello Git
+Gitの練習中
